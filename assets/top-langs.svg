@@ -1,17 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="155" viewBox="0 0 300 155">
-  <rect width="300" height="155" rx="6" fill="#0d1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="202" viewBox="0 0 300 202">
+  <rect width="300" height="202" rx="6" fill="#0d1117"/>
   <text x="20" y="32" fill="#58a6ff" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="14" font-weight="600">Most Used Languages</text>
   
-  <text x="20" y="55" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">HTML</text>
-  <text x="245" y="55" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">54.0%</text>
+  <text x="20" y="55" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">Python</text>
+  <text x="245" y="55" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">85.6%</text>
   <rect x="20" y="61" width="260" height="8" rx="4" fill="#21262d"/>
-  <rect x="20" y="61" width="86" height="8" rx="4" fill="#e34c26"/>
-  <text x="20" y="79" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">Python</text>
-  <text x="245" y="79" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">45.9%</text>
+  <rect x="20" y="61" width="136" height="8" rx="4" fill="#3572A5"/>
+  <text x="20" y="79" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">Rust</text>
+  <text x="245" y="79" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">9.8%</text>
   <rect x="20" y="85" width="260" height="8" rx="4" fill="#21262d"/>
-  <rect x="20" y="85" width="73" height="8" rx="4" fill="#3572A5"/>
-  <text x="20" y="103" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">JavaScript</text>
-  <text x="245" y="103" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">0.1%</text>
+  <rect x="20" y="85" width="15" height="8" rx="4" fill="#dea584"/>
+  <text x="20" y="103" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">HTML</text>
+  <text x="245" y="103" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">3.0%</text>
   <rect x="20" y="109" width="260" height="8" rx="4" fill="#21262d"/>
-  <rect x="20" y="109" width="8" height="8" rx="4" fill="#f1e05a"/>
+  <rect x="20" y="109" width="8" height="8" rx="4" fill="#e34c26"/>
+  <text x="20" y="127" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">TypeScript</text>
+  <text x="245" y="127" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">1.5%</text>
+  <rect x="20" y="133" width="260" height="8" rx="4" fill="#21262d"/>
+  <rect x="20" y="133" width="8" height="8" rx="4" fill="#3178c6"/>
+  <text x="20" y="151" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">Batchfile</text>
+  <text x="245" y="151" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">0.1%</text>
+  <rect x="20" y="157" width="260" height="8" rx="4" fill="#21262d"/>
+  <rect x="20" y="157" width="8" height="8" rx="4" fill="#C1F12E"/>
+  <text x="20" y="175" fill="#e6edf3" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="13">WGSL</text>
+  <text x="245" y="175" fill="#8b949e" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Noto Sans,Helvetica,Arial,sans-serif" font-size="12" text-anchor="end">0.0%</text>
+  <rect x="20" y="181" width="260" height="8" rx="4" fill="#21262d"/>
+  <rect x="20" y="181" width="8" height="8" rx="4" fill="#1a5e9a"/>
 </svg>

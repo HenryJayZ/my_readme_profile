@@ -1,6 +1,6 @@
 # my_readme_profile 💾
 
-Self-hosted assets for [HenryCarm](https://github.com/HenryCarm)'s profile README.
+Self-hosted assets for [HenryJayZ](https://github.com/HenryJayZ)'s profile README.
 
 Every wave, typing SVG, badge, skill icon, stats card, and snake lives here so the profile never goes ugly if external services die.
 
@@ -8,13 +8,13 @@ Every wave, typing SVG, badge, skill icon, stats card, and snake lives here so t
 
 ```
 assets/
-  header.svg / footer.svg   — capsule-render waves
-  typing.svg                — terminal typewriter
+  header.svg / footer.svg   - capsule-render waves
+  typing.svg                - terminal typewriter
   stats.svg / streak.svg / top-langs.svg / activity-graph.svg
-  snake.svg / snake-dark.svg — contribution snake (Action → output branch)
-  views.svg                 — profile view counter snapshot
-  icons/                    — skillicons.dev 128×128 tech icons
-  badges/                   — shields.io chips
+  snake.svg / snake-dark.svg - contribution snake (Action → output branch)
+  views.svg                 - profile view counter snapshot
+  icons/                    - skillicons.dev 128×128 tech icons
+  badges/                   - shields.io chips
 ```
 
 ## Refresh stats
